@@ -1,0 +1,18 @@
+# 建置產物與開發環境
+.gradle/
+.gradle-user-home/
+build/
+run/
+out/
+.idea/
+.vscode/
+*.iml
+
+# 本機工具、設定與通知憑證
+.tools/
+.env
+.env.*
+!.env.example
+local.properties
+config/
+*.log

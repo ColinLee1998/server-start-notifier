@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "server_start_notifier",
+  "version": "${version}",
+  "name": "Server Start Notifier",
+  "description": "伺服器啟動通知 Mod，目前為學習用專案骨架。",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "dev.servernotifier.ServerStartNotifier"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
